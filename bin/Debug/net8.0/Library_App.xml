@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Library_App</name>
+    </assembly>
+    <members>
+        <member name="M:Library_App.Controllers.BooksController.GetBooksTest(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="sortBy">niga</param>
+            <param name="orderBy">niga</param>
+            <returns></returns>
+        </member>
+        <member name="T:Library_App.Migrations.CreateBooksTable">
+            <inheritdoc />
+        </member>
+        <member name="M:Library_App.Migrations.CreateBooksTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Library_App.Migrations.CreateBooksTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Library_App.Migrations.CreateBooksTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
